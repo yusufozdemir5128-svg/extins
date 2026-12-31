@@ -1,0 +1,6 @@
+{
+  "name": "Nova Browser",
+  "description": "Masaüstü Chrome Web Mağazası ve Chrome eklenti desteğine sahip modern Android tarayıcı",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
